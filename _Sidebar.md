@@ -1,3 +1,0 @@
-onajasdlk
-asdşljasşd
-asildjasd
