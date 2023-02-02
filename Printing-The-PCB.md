@@ -20,4 +20,6 @@ Make a mixture using water and ammonium persulfate. then dump your PCB in it.
 ### STEP 9
 Start shaking the mixture back and forth. Keep until the all visible copper is disolved in solution.
 ### STEP 10
+Get your PCB out from the solution. Wipe it using an acetone.
+### STEP 11
 Ready to solder 
