@@ -1,0 +1,1 @@
+Before startng to programming I decided to 
