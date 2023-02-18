@@ -10,7 +10,7 @@ SMD componenets are soldered first and then THT components are soldered. SMD IC'
 
 <img src="https://user-images.githubusercontent.com/64153101/216398523-5fcd6a67-2956-4707-94cf-d432d0d1bfc5.jpeg" width="800" height="800">
 
-Three wires are added in total two of them are added in order to connect ground to LDO and a ground plane to an unconnected ground plane. The last wire is connected to the voltage divider input to measure voltage of the battery.
+Three wires are added. Two of them are added in order to connect ground to LDO and a ground plane to an unconnected ground plane. The last wire is connected to the voltage divider input to measure voltage of the battery.
 
 <img src="https://user-images.githubusercontent.com/64153101/216398495-bdf236e7-1748-4545-8e3f-2f7ac4c52615.jpeg" width="800" height="800">
 
